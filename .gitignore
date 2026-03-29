@@ -1,6 +1,17 @@
+# IDE
+.idea/
+
+# Claude Code
+.claude/
+
+# Environment (credentials)
+**/env.json
+**/env.local.json
+
 # Miscellaneous
 *.class
 *.lock
+!pubspec.lock
 *.log
 *.pyc
 *.swp
