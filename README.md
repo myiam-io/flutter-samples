@@ -23,20 +23,24 @@ cd 1-quickstart
 flutter pub get
 ```
 
-3. Configure your credentials in `lib/main.dart`:
+3. Copy `env.example.json` to `env.json` and fill in your credentials:
 
-```dart
-MyiamConfig(
-  serviceUid: 'YOUR_SERVICE_UID',
-  oauth2ClientId: 'YOUR_CLIENT_ID',
-  apiKey: 'YOUR_API_KEY',
-  redirectScheme: 'myiamsample',
-  redirectHost: 'oauth2callback',
-)
+```bash
+cp env.example.json env.json
+```
+
+```json
+{
+  "SERVICE_UID": "YOUR_SERVICE_UID",
+  "OAUTH2_CLIENT_ID": "YOUR_OAUTH2_CLIENT_ID",
+  "API_KEY": "YOUR_API_KEY",
+  "REDIRECT_SCHEME": "myiamsample",
+  "REDIRECT_HOST": "oauth2callback"
+}
 ```
 
 4. Run the app:
 
 ```bash
-flutter run
+flutter run --dart-define-from-file=env.json
 ```

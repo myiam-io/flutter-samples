@@ -371,10 +371,11 @@ packages:
   myiam_flutter_sdk:
     dependency: "direct main"
     description:
-      path: "/Users/sheldon-park/code/myiam/sdk/myiam-flutter-sdk"
-      relative: false
-    source: path
-    version: "0.3.3"
+      name: myiam_flutter_sdk
+      sha256: a773575dd53bdfde7fadf251493498d9662b157ada0fac6153d5a83a854f6d8f
+      url: "https://pub.dev"
+    source: hosted
+    version: "0.3.4"
   native_toolchain_c:
     dependency: transitive
     description:
